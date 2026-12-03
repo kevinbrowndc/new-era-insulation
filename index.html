@@ -8,7 +8,7 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
+  "@type": "Organization",
   "name": "New Era Insulation LLC",
   "description": "Turnkey industrial mechanical insulation contractor specializing in ammonia refrigeration, cold storage, and food processing facilities.",
   "areaServed": [
@@ -101,6 +101,7 @@ body{background:var(--navy);color:var(--white);font-family:Arial,Helvetica,sans-
 
 const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d');const paths=[[.12,.22,.17],[.27,.31,.21],[.37,.31,.22],[.42,.33,.25],[.45,.38,.49],[.53,.56,.63],[.67,.79,.74],[.79,.86,.79],[.90,.85,.81],[.96,.85,.88]];const motion=matchMedia('(prefers-reduced-motion: reduce)');let frame=0;function draw(t){let w=canvas.clientWidth,h=canvas.clientHeight,d=Math.min(devicePixelRatio||1,2);if(canvas.width!==Math.round(w*d)||canvas.height!==Math.round(h*d)){canvas.width=Math.round(w*d);canvas.height=Math.round(h*d)}ctx.setTransform(d,0,0,d,0,0);ctx.fillStyle='#111528';ctx.fillRect(0,0,w,h);let a=motion.matches?0:t/1000;paths.forEach((p,j)=>{ctx.beginPath();ctx.moveTo(-10,h*p[0]);ctx.quadraticCurveTo(w*.52,h*p[1],w+10,h*p[2]);ctx.strokeStyle='#28334c';ctx.lineWidth=16;ctx.stroke();ctx.strokeStyle='#515e79';ctx.lineWidth=3;ctx.stroke();ctx.setLineDash([12,190]);ctx.lineDashOffset=-a*65-j*47;ctx.strokeStyle=j%2?'#9564c9':'#388dcb';ctx.lineWidth=5;ctx.stroke();ctx.setLineDash([])});if(!motion.matches&&!document.hidden)frame=requestAnimationFrame(draw)}function restart(){cancelAnimationFrame(frame);draw(performance.now())}addEventListener('resize',restart);document.addEventListener('visibilitychange',restart);motion.addEventListener('change',restart);restart();
 </script></body></html>
+
 
 
 
