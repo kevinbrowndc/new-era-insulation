@@ -115,6 +115,22 @@ body{background:var(--navy);color:var(--white);font-family:Arial,Helvetica,sans-
 .hero-slideshow-toggle:focus-visible{outline:2px solid #fff;outline-offset:3px}
 @media(max-width:650px){.hero .hero-photo{object-position:var(--mobile-focus,var(--focus,50% 50%))}}
 @media(prefers-reduced-motion:reduce){.hero .hero-photo{transition:none}}
+
+/* Services project photos */
+.service-gallery{margin:1.35rem 0 1.65rem;max-width:52rem}
+.service-gallery-stage{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:16/9;background:#091225;border:1px solid #304060;border-radius:1rem}
+.service-gallery-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--photo-focus,50% 50%);opacity:0;transition:opacity .5s ease}
+.service-gallery-photo.is-current{opacity:1;z-index:1}
+.service-gallery-bar{display:flex;align-items:center;justify-content:space-between;gap:.6rem;min-height:3rem;color:#d7e2f5}
+.service-gallery-caption{margin:0;font-size:.9rem;line-height:1.4}
+.service-gallery-controls{display:flex;align-items:center;gap:.35rem;flex:none}
+.service-gallery-controls[hidden]{display:none}
+.service-gallery-controls button{display:grid;place-items:center;min-width:44px;min-height:44px;border:1px solid #43577a;border-radius:.5rem;background:#12213c;color:#f5f8ff;font:inherit;cursor:pointer}
+.service-gallery-controls button:hover{background:#1d3254}
+.service-gallery-controls button:focus-visible{outline:2px solid #b2dfff;outline-offset:2px}
+.service-gallery-count{min-width:3.4rem;text-align:center;font-size:.8rem;font-variant-numeric:tabular-nums}
+@media(max-width:650px){.service-gallery-stage{aspect-ratio:4/3}.service-gallery-photo{object-position:var(--photo-focus-mobile,var(--photo-focus,50% 50%))}.service-gallery-caption{font-size:.8rem}.service-gallery-bar{gap:.35rem}}
+@media(prefers-reduced-motion:reduce){.service-gallery-photo{transition:none}}
 </style><link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAkFBMVEULFjEAAAEcLVUTV6JmZZIoSG5cJ52SlrBSWWurpcpqMclrJ6xwhqOaZdINlOkAAP8AZLIObsoaM5AGeepio9hDKXZwJriFLNIMULUCjepVVaoUdN8QIHEFU7AAoPSFcKkHPJEAlPFvKLx/AP9uL8eEJsXKytcActMA//9yMs+qVf//AP/HtdwtOrc2Nr8Mg7fiLVf5AAAAMHRSTlP8APz6/P35/f396xj9/PMBB/X9E/39V+KgVgNoB2AL/RGtlgKug/6gAXUDAf1OkP3nEvzUAAAB/ElEQVR42mVTiXbiMAyUZdmOc5CLsKSlUNrC9trd//+7HTkJaV8VeJjMeEaSZTJzNPj243iP6LEslvc0/fSvphnPm9ZqtETFDZl+jsaMm41lJg3u8vzNmLuV0JjjGTCtwfmvYrKhhI+6m78yyM8MUn3gtKC8MnbqQqY3/QaZuUkghG8az4Ze+wb6ztl/1jkut1EmEfDBKGo6mnO7ZM+ytdWngO5EkFN+Me+waPlmHFtbVXGtBSZkftvbi4BkqqoKxHP4i6GmTUuounJrEyHCJLXUIQu6R4ZWBAlmindeKonAU1vY72h1UAEpTyInNZlLvVDLKX/msqVYxiAhxlilSjrPnghaauhQYZBrCIMSfEzbBvae0EIQnEOFJXIJMmQivpobOnhKp8RUbjroOzgIX2XwlUw5KEEXqAAE4VgGkRh58DFLhCfapypQQAfMhTLyNXye0KNkgjIfbGohhk0CdjMy4EG89xK0DwU9woNLQWRLSKZ/5YTzzHEWSSLDw6kfxChL1Z0O3s5QnSSy9OADACvC+DgVKD6ogcS3YZwbqwGBO8LI7u0NcGhZOken+BOGkkw9MaY9y2imyX8x77VOdV0f9j9cEv5cT/fiYH4yPPQ/6uVmYfFgv1DY58hP96+X1zzubdd1Ooc+wfPVXAh6+w9//uYaL2965Wbc/AcuTRlp+AmGrgAAAABJRU5ErkJggg=="><link rel="stylesheet" href="/assets/floating-menu.css"><script src="/assets/floating-menu.js" defer></script></head><body><details class="floating-menu"><summary aria-label="Menu"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></summary><nav aria-label="Main navigation"><a href="/" aria-current="page">Home</a><a href="#services">Services</a><a href="#projects">Past projects</a><a href="/request-a-quote/">Request a quote</a></nav></details>
 <a class="skip-link" href="#services">Skip to services</a><header class="hero" id="top"><div class="hero-photos" aria-hidden="true">
 <img class="hero-photo is-current" src="/images/hero/rooftop-piping.webp" width="1536" height="1152" alt="" fetchpriority="high" style="--focus:50% 54%;--mobile-focus:38% 48%">
@@ -125,6 +141,27 @@ body{background:var(--navy);color:var(--white);font-family:Arial,Helvetica,sans-
 <p class="label">Our services</p><h2 class="section-title" id="services-heading">Mechanical Insulation Services for Cold Storage &amp; Industrial Plants</h2>
 <p class="intro">New Era Insulation works with cold-storage and distribution facilities, food and beverage processors, manufacturers, and industrial plants.</p>
 <p class="experience">Our team brings <strong>25+ years of industry experience</strong> to mechanical insulation projects.</p>
+
+<div class="service-gallery" role="region" aria-label="Project photo slideshow">
+  <div class="service-gallery-stage" id="service-gallery-stage">
+<img class="service-gallery-photo is-current" src="/images/services/co2-refrigerant-piping.webp" alt="Metal-jacketed CO₂ refrigeration piping" width="900" height="1600" style="--photo-focus:50% 44%" loading="lazy" decoding="async">
+<img class="service-gallery-photo" data-src="/images/services/mechanical-room-vessels.webp" alt="Metal-jacketed piping around a mechanical-room vessel" width="1152" height="1536" style="--photo-focus:50% 53%" aria-hidden="true" decoding="async">
+<img class="service-gallery-photo" data-src="/images/services/ammonia-vessel.webp" alt="White-jacketed ammonia piping and overhead vessel" width="1200" height="1600" style="--photo-focus:50% 37%" aria-hidden="true" decoding="async">
+<img class="service-gallery-photo" data-src="/images/services/blue-equipment.webp" alt="Blue-jacketed industrial equipment and insulated piping" width="1280" height="960" style="--photo-focus:50% 46%" aria-hidden="true" decoding="async">
+<img class="service-gallery-photo" data-src="/images/services/overhead-pipework.webp" alt="Overhead pipe insulation with metal jacketing" width="1152" height="1536" style="--photo-focus:50% 35%" aria-hidden="true" decoding="async">
+<img class="service-gallery-photo" data-src="/images/services/rooftop-co2-rack.webp" alt="Parallel insulated CO₂ lines on a rooftop pipe rack" width="1152" height="1536" style="--photo-focus:50% 45%" aria-hidden="true" decoding="async">
+</div>
+  <div class="service-gallery-bar">
+    <p class="service-gallery-caption">Metal-jacketed CO₂ refrigeration piping</p>
+    <div class="service-gallery-controls" hidden>
+      <button type="button" data-gallery-prev aria-label="Previous project photo" aria-controls="service-gallery-stage">‹</button>
+      <span class="service-gallery-count" aria-hidden="true">1 / 6</span>
+      <button type="button" data-gallery-next aria-label="Next project photo" aria-controls="service-gallery-stage">›</button>
+      <button type="button" data-gallery-toggle aria-label="Pause project slideshow" aria-controls="service-gallery-stage">Ⅱ</button>
+    </div>
+    <span class="service-gallery-live" role="status" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap"></span>
+  </div>
+</div>
 <div class="service-grid">
 <article class="service-card"><span class="service-index" aria-hidden="true">01</span><h3>Ammonia &amp; CO₂ Refrigeration</h3><p>Mechanical insulation for ammonia and CO₂ piping and equipment in industrial refrigeration systems.</p></article>
 <article class="service-card"><span class="service-index" aria-hidden="true">02</span><h3>Thermal &amp; Acoustic Insulation</h3><p>Insulation to manage heat transfer and help reduce noise in industrial facilities.</p></article>
@@ -175,6 +212,73 @@ body{background:var(--navy);color:var(--white);font-family:Arial,Helvetica,sans-
   toggle.addEventListener('click', () => { paused = !paused; sync(); });
   document.addEventListener('visibilitychange', queue);
   motion.addEventListener('change', sync);
+  sync();
+})();
+
+(() => {
+  const gallery = document.querySelector('.service-gallery');
+  if (!gallery) return;
+  const photos = [...gallery.querySelectorAll('.service-gallery-photo')];
+  if (photos.length < 2) return;
+  const controls = gallery.querySelector('.service-gallery-controls');
+  const toggle = gallery.querySelector('[data-gallery-toggle]');
+  const caption = gallery.querySelector('.service-gallery-caption');
+  const count = gallery.querySelector('.service-gallery-count');
+  const live = gallery.querySelector('.service-gallery-live');
+  const stage = gallery.querySelector('.service-gallery-stage');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  let current = 0, timer = 0, version = 0, inView = false, optIn = false, paused = false;
+  const canPlay = () => !paused && (!motion.matches || optIn);
+  const schedule = () => {
+    clearTimeout(timer);
+    if (canPlay() && inView && !document.hidden)
+      timer = setTimeout(() => show(1, false), 6500);
+  };
+  const show = async (step, manual) => {
+    clearTimeout(timer);
+    const request = ++version;
+    const next = (current + step + photos.length) % photos.length;
+    const photo = photos[next];
+    if (!photo.hasAttribute('src')) photo.src = photo.dataset.src;
+    photo.loading = 'eager';
+    try { await photo.decode(); } catch {
+      if (request === version) schedule();
+      return;
+    }
+    if (request !== version) return;
+    if (manual || (canPlay() && inView && !document.hidden)) {
+      photos[current].classList.remove('is-current');
+      photos[current].setAttribute('aria-hidden', 'true');
+      photo.classList.add('is-current');
+      photo.removeAttribute('aria-hidden');
+      current = next;
+      caption.textContent = photo.alt;
+      count.textContent = (current + 1) + ' / ' + photos.length;
+      if (manual) live.textContent = 'Photo ' + (current + 1) + ' of ' + photos.length + ': ' + photo.alt;
+    }
+    schedule();
+  };
+  const sync = () => {
+    const label = canPlay() ? 'Pause project slideshow' : 'Play project slideshow';
+    toggle.textContent = canPlay() ? 'Ⅱ' : '▶';
+    toggle.setAttribute('aria-label', label);
+    toggle.title = label;
+    schedule();
+  };
+  gallery.querySelector('[data-gallery-prev]').addEventListener('click', () => show(-1, true));
+  gallery.querySelector('[data-gallery-next]').addEventListener('click', () => show(1, true));
+  toggle.addEventListener('click', () => {
+    ++version;
+    paused = canPlay();
+    optIn = !paused;
+    sync();
+  });
+  motion.addEventListener('change', () => { ++version; optIn = false; sync(); });
+  document.addEventListener('visibilitychange', schedule);
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => { inView = entry.isIntersecting; schedule(); }, {threshold:.15}).observe(stage);
+  } else { inView = true; }
+  controls.hidden = false;
   sync();
 })();
 </script></body></html>
