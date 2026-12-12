@@ -18,78 +18,102 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": [
-    "Organization",
-    "GeneralContractor"
-  ],
-  "name": "New Era Insulation LLC",
-  "description": "Turnkey industrial mechanical insulation contractor specializing in ammonia and CO₂ refrigeration, cold storage, and food processing facilities.",
-  "url": "https://www.newerainsulationllc.com/",
-  "address": {
-    "@type": "PostalAddress",
-    "addressCountry": "US"
-  },
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "telephone": "+1-270-702-8771",
-    "contactType": "sales"
-  },
-  "areaServed": [
-    "United States",
-    "Kansas",
-    "Georgia",
-    "South Carolina",
-    "Minnesota"
-  ],
-  "knowsAbout": [
-    "Mechanical Insulation",
-    "Ammonia Refrigeration Insulation",
-    "CO₂ Refrigeration Insulation",
-    "Cold Storage Insulation",
-    "Industrial Pipe Insulation",
-    "Thermal and Acoustic Insulation"
-  ],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Mechanical Insulation Services",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Ammonia & CO₂ Refrigeration Insulation"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Thermal & Acoustic Insulation"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Pipes, Tanks & Vessels Insulation"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Maintenance, Repairs & Retrofits"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Energy Efficiency Upgrades"
-        }
+  "@graph": [
+    {
+      "@type": [
+        "HomeAndConstructionBusiness",
+        "LocalBusiness"
+      ],
+      "@id": "https://www.newerainsulationllc.com/#business",
+      "name": "New Era Insulation LLC",
+      "url": "https://www.newerainsulationllc.com/",
+      "description": "Turnkey industrial mechanical insulation contractor specializing in ammonia and CO₂ refrigeration, cold storage, and food processing facilities.",
+      "telephone": "+1-270-702-8771",
+      "logo": "https://www.newerainsulationllc.com/images/new-era-logo.svg",
+      "image": "https://www.newerainsulationllc.com/images/hero/rooftop-piping.webp",
+      "areaServed": [
+        "United States",
+        "Kansas",
+        "Georgia",
+        "South Carolina",
+        "Minnesota"
+      ],
+      "hasOfferCatalog": {
+        "@id": "https://www.newerainsulationllc.com/#service-catalog"
       }
-    ]
-  }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.newerainsulationllc.com/#website",
+      "name": "New Era Insulation LLC",
+      "url": "https://www.newerainsulationllc.com/",
+      "publisher": {
+        "@id": "https://www.newerainsulationllc.com/#business"
+      }
+    },
+    {
+      "@type": "OfferCatalog",
+      "@id": "https://www.newerainsulationllc.com/#service-catalog",
+      "name": "Mechanical Insulation Services",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Ammonia & CO₂ Refrigeration",
+            "description": "Mechanical insulation for ammonia and CO₂ piping and equipment in industrial refrigeration systems.",
+            "provider": {
+              "@id": "https://www.newerainsulationllc.com/#business"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Thermal & Acoustic Insulation",
+            "description": "Insulation to manage heat transfer and help reduce noise in industrial facilities.",
+            "provider": {
+              "@id": "https://www.newerainsulationllc.com/#business"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Pipes, Tanks & Vessels",
+            "description": "Insulation for piping, tanks, and vessels based on operating conditions and project specifications.",
+            "provider": {
+              "@id": "https://www.newerainsulationllc.com/#business"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Maintenance, Repairs & Retrofits",
+            "description": "Repair damaged insulation, replace aging systems, and retrofit existing equipment.",
+            "provider": {
+              "@id": "https://www.newerainsulationllc.com/#business"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Energy Efficiency Upgrades",
+            "description": "Upgrade existing insulation to help limit heat loss or gain.",
+            "provider": {
+              "@id": "https://www.newerainsulationllc.com/#business"
+            }
+          }
+        }
+      ]
+    }
+  ]
 }
 </script><style>
 *{box-sizing:border-box}body{margin:0;background:#111b23;color:#f5f5f7;font-family:Arial,sans-serif}.hero{position:relative;isolation:isolate;overflow:hidden;min-height:100vh;min-height:100svh;display:grid;place-items:center;text-align:center;padding:100px 26px 60px}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#111820,transparent 65%);z-index:-1}.logo{position:absolute;top:20px;left:20px;width:76px;height:auto}.content{width:100%;max-width:850px}h1{font-size:clamp(34px,8vw,62px);line-height:1.13;letter-spacing:-.7px;margin:0 auto 22px;font-weight:750}.hero-subhead{color:#b9bec8;font-size:18px;line-height:1.6;margin:0 auto 20px;font-weight:400}.cta{display:inline-block;padding:17px 24px;border-radius:7px;background:linear-gradient(110deg,#287db8,#69459c);color:white;font-size:17px;font-weight:700;border:0}.cta:disabled{opacity:1;cursor:default}
