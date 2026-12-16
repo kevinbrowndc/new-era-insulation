@@ -1,0 +1,12 @@
+{
+  "name": "new-era-admin-review",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test .github/admin.test.mjs"
+  },
+  "type": "commonjs",
+  "private": true,
+  "dependencies": {
+    "google-auth-library": "11.4.1"
+  }
+}
